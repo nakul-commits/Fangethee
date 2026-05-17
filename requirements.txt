@@ -1,0 +1,9 @@
+flask
+gunicorn
+flask-cors
+requests
+python-whois
+mmh3
+beautifulsoup4
+sib-api-v3-sdk
+dnspython
